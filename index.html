@@ -1,0 +1,1039 @@
+<!doctype html>
+<!--
+  This tells the browser that we are using HTML5.
+  HTML5 is the modern version of HTML used to build websites.
+-->
+
+<html lang="en">
+  <!-- The website language is English. -->
+
+  <head>
+    <!--
+      The HEAD contains information ABOUT the website.
+      Most of this information is not displayed directly on the page.
+    -->
+
+    <!-- Allows the website to display letters and symbols correctly. -->
+    <meta charset="UTF-8" />
+
+    <!--
+      Makes the website responsive.
+      This means the website can adjust to different screen sizes,
+      such as phones, tablets and computers.
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--
+      A short description of the website.
+      Search engines such as Google can use this description
+      when displaying the website in search results.
+    -->
+    <meta
+      name="description"
+      content="JN — ICT professional, data analyst and Applied Computing graduate. Explore professional experience, skills and projects."
+    />
+
+    <!-- Sets the browser theme colour where supported. -->
+    <meta name="theme-color" content="#102d4f" />
+
+    <!-- This is the title displayed on the browser tab. -->
+    <title>JUDY_NGETHE| ICT Professional & Data Analyst</title>
+
+    <!--
+      These two lines help the browser connect to Google Fonts faster.
+      Preconnect means we prepare the connection before downloading fonts.
+    -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!--
+      Imports two fonts from Google Fonts.
+      DM Sans and Manrope control how the text looks on the website.
+    -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!--
+      Connects our external CSS file.
+      CSS controls colours, spacing, layouts, fonts and general appearance.
+      The actual styling is inside the css folder.
+    -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!--
+      Connects our JavaScript file.
+      JavaScript adds behaviour and interactivity to the website.
+
+      defer means the browser will wait until the HTML has been
+      processed before running the JavaScript.
+    -->
+    <script src="js/script.js" defer></script>
+  </head>
+
+  <!--
+    The BODY contains everything visitors can actually see
+    when they open the website.
+  -->
+  <body>
+    <!-- ====================================================== -->
+    <!-- HEADER AND NAVIGATION                                  -->
+    <!-- ====================================================== -->
+
+    <!--
+      HEADER is the top part of the website.
+      It contains the navigation menu and the website branding.
+    -->
+    <header class="site-header">
+      <!--
+        NAV means navigation.
+        It contains links that help visitors move between
+        different sections of the same website.
+
+        aria-label helps screen readers understand this navigation.
+      -->
+      <nav class="nav container" aria-label="Main navigation">
+        <!--
+          Website name/logo.
+          Clicking it takes the visitor back to the Home section.
+
+          #home refers to the section whose ID is home.
+        -->
+        <a class="brand" href="#home"> JUDY_NGETHE<span>.</span> </a>
+
+        <!--
+          This is the mobile menu button.
+
+          It is used to open and close the navigation links
+          when someone is viewing the website on a small screen.
+
+          aria-expanded="false" means the menu starts closed.
+        -->
+        <button
+          class="menu-toggle"
+          aria-label="Open navigation"
+          aria-expanded="false"
+        >
+          <!--
+            These three empty spans create the three horizontal
+            lines commonly used as a hamburger menu icon.
+
+            CSS controls their size and appearance.
+          -->
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <!--
+          These are the navigation links.
+
+          Each link takes the visitor to a different section
+          using that section's ID.
+        -->
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+          <a href="#contact" class="nav-contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- ====================================================== -->
+    <!-- MAIN WEBSITE CONTENT                                   -->
+    <!-- ====================================================== -->
+
+    <!--
+      MAIN contains the main content of the website.
+
+      It holds all the major sections visitors will read.
+    -->
+    <main>
+      <!-- ================================================== -->
+      <!-- SECTION 1: HERO / HOME                              -->
+      <!-- ================================================== -->
+
+      <!--
+        This is the first section visitors see.
+
+        id="home" allows the navigation menu to link here.
+        The hero class is used by CSS to style this section.
+      -->
+      <section class="hero section" id="home">
+        <!--
+          Container keeps the content aligned and prevents
+          it from stretching too far across the screen.
+
+          hero-grid allows CSS to arrange the text and image
+          side by side on larger screens.
+        -->
+        <div class="container hero-grid">
+          <!-- LEFT SIDE: INTRODUCTION TEXT -->
+          <div class="hero-copy">
+            <!-- Small introductory label above the main heading. -->
+            <p class="eyebrow">
+              <span class="eyebrow-line"></span>
+              PROFESSIONAL PORTFOLIO
+            </p>
+
+            <!-- Main heading showing the website owner's name. -->
+            <h1>Judy <span>Ngethe</span></h1>
+
+            <!-- Professional title. -->
+            <h2>ICT Professional <i>&</i> Data Analyst</h2>
+
+            <!--
+              A short professional introduction.
+
+              The paragraph gives visitors a quick understanding
+              of Judy's professional background.
+            -->
+            <p class="hero-intro">
+              An Applied Computing graduate with a blended background in ICT
+              support, data analysis and business operations. I use technology,
+              data and practical problem-solving to support better services and
+              informed decisions.
+            </p>
+
+            <!--
+              These are the two main action buttons.
+
+              One downloads the CV.
+              The other takes visitors to the Contact section.
+            -->
+            <div class="hero-actions">
+              <!--
+                DOWNLOAD CV BUTTON
+
+                href points to the location of the PDF file.
+                download tells the browser to download the file
+                instead of simply opening it.
+              -->
+              <a
+                class="button button-primary"
+                href="assets/Judy_Ngethe_CV_Updated.pdf"
+                download
+              >
+                Download CV <span aria-hidden="true">↓</span>
+              </a>
+
+              <!--
+                CONTACT BUTTON
+
+                Clicking this takes the visitor to the contact section.
+              -->
+              <a class="button button-outline" href="#contact">
+                Get in touch <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+
+            <!--
+              Additional professional information.
+
+              This displays the location and main professional areas.
+            -->
+            <div class="hero-meta">
+              <span><b></b> Nairobi, Kenya</span>
+
+              <span>ICT Support · Data · Business Operations</span>
+            </div>
+          </div>
+
+          <!-- RIGHT SIDE: PROFILE IMAGE -->
+          <div class="hero-visual">
+            <!--
+              This div acts as a frame around the profile picture.
+              CSS controls the image size, shape and positioning.
+            -->
+            <div class="portrait-frame">
+              <!--
+                Displays the profile photograph.
+
+                src tells the browser where the image is stored.
+                alt provides a text description if the image
+                cannot load and helps screen readers.
+              -->
+              <img
+                src="assets/judy-profile.jpeg"
+                alt="Professional portrait of Judy Ngethe"
+              />
+            </div>
+
+            <!-- Small caption displayed below the profile image. -->
+            <div class="visual-caption">
+              <span>PROFILE</span>
+              <span>Curious. Analytical. Practical.</span>
+            </div>
+
+            <!--
+              Decorative elements.
+
+              These divs do not contain text or images.
+              They are mainly used by CSS to create visual designs.
+            -->
+            <div class="decor decor-one"></div>
+            <div class="decor decor-two"></div>
+          </div>
+        </div>
+
+        <!--
+          Bottom part of the hero section.
+
+          This tells visitors that there is more content
+          further down the page.
+        -->
+        <div class="hero-bottom container">
+          <span>SCROLL TO EXPLORE</span>
+          <span class="scroll-line"></span>
+        </div>
+      </section>
+
+      <!-- ================================================== -->
+      <!-- SECTION 2: ABOUT ME                                 -->
+      <!-- ================================================== -->
+
+      <!--
+        This section introduces the website owner.
+
+        section-light gives the section a light background.
+        id="about" connects it to the About navigation link.
+      -->
+      <section class="section section-light" id="about">
+        <!--
+          two-column arranges the content into two columns:
+          the heading on one side and the description on the other.
+        -->
+        <div class="container two-column">
+          <!-- LEFT COLUMN: SECTION HEADING -->
+          <div>
+            <p class="eyebrow">01 — ABOUT ME</p>
+
+            <h2 class="section-title">
+              Technology with a <em>practical purpose.</em>
+            </h2>
+          </div>
+
+          <!-- RIGHT COLUMN: PERSONAL INTRODUCTION -->
+          <div class="about-content">
+            <!-- Main introductory statement. -->
+            <p class="lead">
+              I bring together technical knowledge, analytical thinking and
+              hands-on business experience.
+            </p>
+
+            <!--
+              This paragraph explains educational background
+              and previous professional experience.
+            -->
+            <p>
+              As a Bachelor of Science in Applied Computing graduate, I have
+              developed a foundation in ICT support, software development,
+              databases and data analysis. My professional experience also spans
+              customer service, sales support and demand planning, giving me an
+              appreciation of how reliable technology and accurate information
+              contribute to effective operations.
+            </p>
+
+            <!--
+              This paragraph explains professional values
+              and the type of opportunities being pursued.
+            -->
+            <p>
+              I value clear communication, collaboration, attention to detail
+              and continuous learning. I am interested in opportunities where
+              technology and data can improve processes, strengthen service
+              delivery and support sound decision-making.
+            </p>
+
+            <!--
+              These are small labels showing important professional strengths.
+
+              Each span holds one tag.
+            -->
+            <div class="about-tags">
+              <span>Problem-solving</span>
+              <span>Data-informed thinking</span>
+              <span>Service delivery</span>
+              <span>Collaboration</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================== -->
+      <!-- SECTION 3: PROFESSIONAL EXPERIENCE                  -->
+      <!-- ================================================== -->
+
+      <!--
+        This section displays professional work experience.
+
+        id="experience" allows the Experience navigation link
+        to bring visitors directly here.
+      -->
+      <section class="section" id="experience">
+        <div class="container">
+          <!--
+            Heading area for the experience section.
+            It contains a title and a short description.
+          -->
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">02 — CAREER JOURNEY</p>
+
+              <h2 class="section-title">Professional <em>experience.</em></h2>
+            </div>
+
+            <!-- Short explanation of the experience displayed below. -->
+            <p class="section-note">
+              A combination of ICT, analytics, customer service and business
+              operations.
+            </p>
+          </div>
+
+          <!--
+            TIMELINE
+
+            This div groups all the work experience entries.
+
+            Each article represents one job or professional experience.
+            CSS arranges the entries into a visual career timeline.
+          -->
+          <div class="timeline">
+            <!-- JOB 1 -->
+            <article class="timeline-item">
+              <!-- Period of employment. -->
+              <div class="date">2025–2026</div>
+
+              <!-- Job title, employer and responsibilities. -->
+              <div class="timeline-body">
+                <h3>ICT Officer</h3>
+
+                <h4>Ministry of Foreign and Diaspora Affairs</h4>
+
+                <p>
+                  Provide technical support for systems, printers, servers and
+                  network infrastructure. Maintain and troubleshoot hardware and
+                  software, helping to ensure secure systems and uninterrupted
+                  IT services.
+                </p>
+              </div>
+            </article>
+
+            <!-- JOB 2 -->
+            <article class="timeline-item">
+              <div class="date">2022–2025</div>
+
+              <div class="timeline-body">
+                <h3>Independent Data Analyst Projects</h3>
+
+                <h4>Project-based experience</h4>
+
+                <p>
+                  Completed independent projects involving data analysis and
+                  business insights, including sales data analysis, inventory
+                  management and customer segmentation.
+                </p>
+              </div>
+            </article>
+
+            <!-- JOB 3: UNIVERSITY / PRACTICAL LEARNING -->
+            <article class="timeline-item">
+              <div class="date">2019–2023</div>
+
+              <div class="timeline-body">
+                <h3>Data Analyst – Student</h3>
+
+                <h4>KCA University · BSc Applied Computing</h4>
+
+                <p>
+                  Developed practical skills in Excel, statistics, business
+                  intelligence tools, Python, NumPy, pandas, data-visualisation
+                  libraries, SQL, MongoDB and professional communication.
+                </p>
+              </div>
+            </article>
+
+            <!-- JOB 4: RED HAT TRAINING -->
+            <article class="timeline-item">
+              <div class="date">Oct 2022–Feb 2023</div>
+
+              <div class="timeline-body">
+                <h3>Red Hat Trainee</h3>
+
+                <h4>Trans Business Machine, Nairobi</h4>
+
+                <p>
+                  Undertook structured training in Red Hat Enterprise Linux,
+                  including installation, configuration and administration.
+                  Gained knowledge of essential tools, services and core Linux
+                  concepts.
+                </p>
+              </div>
+            </article>
+
+            <!-- JOB 5: ONLINE TUTOR -->
+            <article class="timeline-item">
+              <div class="date">Jan 2019–Aug 2022</div>
+
+              <div class="timeline-body">
+                <h3>Online Tutor</h3>
+
+                <h4>Course Hero</h4>
+
+                <p>
+                  Provided tutor support by responding to academic questions and
+                  helping learners understand subject material.
+                </p>
+              </div>
+            </article>
+
+            <!-- JOB 6: KNBS -->
+            <article class="timeline-item">
+              <div class="date">Apr–Dec 2014</div>
+
+              <div class="timeline-body">
+                <h3>Female Interviewer</h3>
+
+                <h4>
+                  Kenya National Bureau of Statistics (KNBS), Kiambu, Kenya
+                </h4>
+
+                <p>
+                  Conducted interviews, supported training, built rapport with
+                  respondents and promoted data accuracy and confidentiality
+                  while resolving fieldwork issues.
+                </p>
+              </div>
+            </article>
+
+            <!-- JOB 7: SALES ASSISTANT -->
+            <article class="timeline-item">
+              <div class="date">2010–2014</div>
+
+              <div class="timeline-body">
+                <h3>Sales Assistant</h3>
+
+                <h4>East African Breweries Ltd, Nairobi</h4>
+
+                <p>
+                  Supported sales growth through product promotion, customer
+                  management, market analysis and performance reporting.
+                </p>
+              </div>
+            </article>
+
+            <!-- JOB 8: UNILEVER CUSTOMER SERVICE -->
+            <article class="timeline-item">
+              <div class="date">2006–2009</div>
+
+              <div class="timeline-body">
+                <h3>Customer Service Coordinator – CCFOT</h3>
+
+                <h4>Unilever Kenya Ltd, Nairobi</h4>
+
+                <p>
+                  Supported CCFOT tool automation with FShift to improve data
+                  accuracy; trained departments on best practices; resolved
+                  customer issues, coordinated internal teams, managed
+                  escalations and monitored service metrics to support
+                  continuous improvement across East and Central Africa.
+                </p>
+              </div>
+            </article>
+
+            <!-- JOB 9: DEMAND PLANNING -->
+            <article class="timeline-item">
+              <div class="date">2005</div>
+
+              <div class="timeline-body">
+                <h3>Assistant Demand Planner</h3>
+
+                <h4>Unilever Kenya Ltd, Nairobi</h4>
+
+                <p>
+                  Supported demand forecasting through historical data analysis
+                  and root-cause reviews; maintained database quality, reviewed
+                  statistical models, validated forecasts and managed market
+                  groups for different product packs.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================== -->
+      <!-- SECTION 4: SKILLS AND CAPABILITIES                  -->
+      <!-- ================================================== -->
+
+      <!--
+        This section displays technical and professional skills.
+
+        section-dark applies the dark background styling.
+        id="skills" connects this section to the navigation menu.
+      -->
+      <section class="section section-dark" id="skills">
+        <div class="container">
+          <!-- Small heading above the main skills title. -->
+          <p class="eyebrow eyebrow-light">03 — CAPABILITIES</p>
+
+          <h2 class="section-title light-title">
+            Skills & <em>strengths.</em>
+          </h2>
+
+          <!-- Introduction to the skills displayed below. -->
+          <p class="section-intro">
+            A practical mix of technical, analytical and professional
+            capabilities developed through education, training and work
+            experience.
+          </p>
+
+          <!--
+            SKILLS GRID
+
+            This div groups all four skill cards.
+
+            CSS controls how the cards are arranged on the screen.
+          -->
+          <div class="skills-grid">
+            <!-- SKILL CARD 1: DATA AND ANALYTICS -->
+            <article class="skill-card">
+              <!-- Small card number. -->
+              <span class="skill-number">01</span>
+
+              <h3>Data & Analytics</h3>
+
+              <p>
+                Data analysis · Statistical programming · Machine learning ·
+                Data management · Visualisation · Power BI · Excel
+              </p>
+            </article>
+
+            <!-- SKILL CARD 2: DEVELOPMENT AND DATABASES -->
+            <article class="skill-card">
+              <span class="skill-number">02</span>
+
+              <h3>Development & Databases</h3>
+
+              <p>
+                Programming languages · HTML · CSS · JavaScript · Python · SQL ·
+                MySQL · MongoDB
+              </p>
+            </article>
+
+            <!-- SKILL CARD 3: ICT AND SYSTEMS -->
+            <article class="skill-card">
+              <span class="skill-number">03</span>
+
+              <h3>ICT & Systems</h3>
+
+              <p>
+                ICT support · Hardware and software troubleshooting · Network
+                infrastructure support · Red Hat Enterprise Linux
+              </p>
+            </article>
+
+            <!-- SKILL CARD 4: PROFESSIONAL STRENGTHS -->
+            <article class="skill-card">
+              <span class="skill-number">04</span>
+
+              <h3>Professional Strengths</h3>
+
+              <p>
+                Communication · Team collaboration · Problem-solving ·
+                Organisation and time management · Attention to detail ·
+                Adaptability
+              </p>
+            </article>
+          </div>
+
+          <!--
+            Additional note below the skill cards.
+            It clarifies that no skill proficiency ratings
+            have been invented or assumed.
+          -->
+          <!-- <p class="skills-footnote">
+            Skill areas are presented as listed or described in the supplied CV;
+            no additional proficiency ratings have been assumed.
+          </p> -->
+        </div>
+      </section>
+
+      <!-- ================================================== -->
+      <!-- SECTION 5: PROJECTS                                 -->
+      <!-- ================================================== -->
+
+      <!--
+        This section showcases academic and practical projects.
+
+        id="projects" connects the Projects navigation link here.
+      -->
+      <section class="section section-light" id="projects">
+        <div class="container">
+          <!-- Project section heading and introduction. -->
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">04 — SELECTED WORK</p>
+
+              <h2 class="section-title">Academic <em>projects.</em></h2>
+            </div>
+
+            <p class="section-note">
+              Selected academic and practical projects from my Applied Computing
+              journey.
+            </p>
+          </div>
+
+          <!--
+            PROJECT GRID
+
+            This div holds all project cards.
+
+            Each article below represents one project.
+          -->
+          <div class="project-grid">
+            <!-- PROJECT 1: POTATO DISEASE PREDICTION -->
+            <article class="project-card">
+              <!-- Project category and period. -->
+              <div class="project-top">
+                <span>01 / MACHINE LEARNING</span>
+                <span>2021–2022</span>
+              </div>
+
+              <h3>Potato Disease Prediction and Diagnosis App</h3>
+
+              <!-- Short project description. -->
+              <p>
+                Machine-learning project using a Kaggle plant-disease dataset,
+                with image classification and model-serving components.
+              </p>
+
+              <!--
+                TECHNOLOGY TAGS
+
+                These spans display the technologies used
+                in the project as small labels.
+              -->
+              <div class="tech-list">
+                <span>TensorFlow</span>
+                <span>CNNs</span>
+                <span>FastAPI</span>
+                <span>TensorFlow Lite</span>
+                <span>Google Cloud</span>
+              </div>
+
+              <!--
+                External GitHub project link.
+
+                target="_blank" opens the link in a new browser tab.
+                rel="noopener" improves security when opening
+                external websites in a new tab.
+              -->
+              <a
+                class="text-link"
+                href="https://github.com/claire-sivan/Potato-Disease-Prediction-and-Diagnosis-App"
+                target="_blank"
+                rel="noopener"
+              >
+                View project on GitHub ↗
+              </a>
+            </article>
+
+            <!-- PROJECT 2: PHARMACEUTICAL WEB APPLICATION -->
+            <article class="project-card">
+              <div class="project-top">
+                <span>02 / WEB DEVELOPMENT</span>
+                <span>May–Aug 2021</span>
+              </div>
+
+              <h3>Pharmaceutical Web-Based Application</h3>
+
+              <p>
+                A web application project with a browser-based frontend, Python
+                Flask backend and MySQL database.
+              </p>
+
+              <!-- Technologies used in this project. -->
+              <div class="tech-list">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Python Flask</span>
+                <span>MySQL</span>
+              </div>
+
+              <!-- Link to the project's GitHub repository. -->
+              <a
+                class="text-link"
+                href="https://github.com/clairesivan/pharmaceticual_web_based_app"
+                target="_blank"
+                rel="noopener"
+              >
+                View project on GitHub ↗
+              </a>
+            </article>
+
+            <!-- PROJECT 3: STUDENT PERFORMANCE PREDICTION -->
+            <article class="project-card">
+              <div class="project-top">
+                <span>03 / PREDICTIVE ANALYTICS</span>
+                <span>Jan–Mar 2021</span>
+              </div>
+
+              <h3>Predicting Student Performance</h3>
+
+              <p>
+                A predictive learner analytics system developed as an academic
+                project.
+              </p>
+
+              <!-- Technologies and concepts associated with the project. -->
+              <div class="tech-list">
+                <span>Predictive analytics</span>
+                <span>Student data</span>
+              </div>
+
+              <!-- Link to the project's GitHub repository. -->
+              <a
+                class="text-link"
+                href="https://github.com/claire-ivan/Predictive_learner_analytic_system"
+                target="_blank"
+                rel="noopener"
+              >
+                View project on GitHub ↗
+              </a>
+            </article>
+
+            <!-- PROJECT 4: INDEPENDENT DATA ANALYSIS -->
+            <article class="project-card project-card-muted">
+              <div class="project-top">
+                <span>04 / DATA ANALYSIS</span>
+                <span>2022–2025</span>
+              </div>
+
+              <h3>Independent Data Analysis</h3>
+
+              <p>
+                Independent project work involving sales data analysis,
+                inventory management information and customer segmentation.
+              </p>
+
+              <!-- Skills and areas covered by this project. -->
+              <div class="tech-list">
+                <span>Data analysis</span>
+                <span>Business insights</span>
+                <span>Segmentation</span>
+              </div>
+
+              <!--
+                This is plain text rather than a clickable link.
+                It tells visitors that more project information
+                can be provided when requested.
+              -->
+              <span class="project-note">
+                Project details available on request
+              </span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================== -->
+      <!-- SECTION 6: EDUCATION AND TRAINING                   -->
+      <!-- ================================================== -->
+
+      <!--
+        This section displays academic qualifications
+        and professional training.
+      -->
+      <section class="section" id="education">
+        <div class="container two-column education-layout">
+          <!-- LEFT COLUMN: SECTION TITLE -->
+          <div>
+            <p class="eyebrow">05 — EDUCATION & TRAINING</p>
+
+            <h2 class="section-title">Learning as a <em>foundation.</em></h2>
+          </div>
+
+          <!-- RIGHT COLUMN: EDUCATION DETAILS -->
+          <div class="education-list">
+            <!-- EDUCATION 1: BACHELOR'S DEGREE -->
+            <article>
+              <!-- Period of study. -->
+              <span class="edu-year">2019–2023</span>
+
+              <h3>Bachelor of Science in Applied Computing</h3>
+
+              <h4>KCA University</h4>
+
+              <p>Second Class Honours, Upper Division.</p>
+            </article>
+
+            <!-- EDUCATION 2: RED HAT TRAINING -->
+            <article>
+              <span class="edu-year">Oct 2022–Feb 2023</span>
+
+              <h3>Red Hat Enterprise Linux Training</h3>
+
+              <h4>Trans Business Machine, Nairobi</h4>
+
+              <p>
+                Training in Linux installation, configuration, administration,
+                tools and services.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================== -->
+      <!-- SECTION 7: CONTACT                                  -->
+      <!-- ================================================== -->
+
+      <!--
+        This is the contact section.
+
+        It provides ways for potential employers,
+        recruiters and collaborators to reach Judy.
+
+        section-dark gives it a dark background.
+      -->
+      <section class="section contact-section section-dark" id="contact">
+        <div class="container contact-grid">
+          <!-- LEFT SIDE: CONTACT INTRODUCTION -->
+          <div>
+            <p class="eyebrow eyebrow-light">06 — CONTACT</p>
+
+            <h2 class="section-title light-title">
+              Let’s start a <em>conversation.</em>
+            </h2>
+
+            <p class="contact-intro">
+              For professional opportunities, collaboration or enquiries, please
+              get in touch.
+            </p>
+          </div>
+
+          <!-- RIGHT SIDE: CONTACT INFORMATION -->
+          <div class="contact-details">
+            <!--
+              EMAIL LINK
+
+              mailto: tells the browser to open the user's
+              default email application.
+
+              The email address is the recipient.
+            -->
+            <a href="mailto:ciiru.ngethe@gmail.com">
+              <span>EMAIL</span>
+              ciiru.ngethe@gmail.com ↗
+            </a>
+
+            <!--
+              PHONE LINK
+
+              tel: tells the device to open its calling application.
+
+              The number is written in international format.
+            -->
+            <a href="tel:+254721829357">
+              <span>PHONE</span>
+              +254 721 829 357 ↗
+            </a>
+
+            <!--
+              LINKEDIN LINK
+
+              Clicking this takes visitors to the LinkedIn profile.
+
+              target="_blank" opens LinkedIn in another tab.
+            -->
+            <a
+              href="https://www.linkedin.com/in/judy-ngethe-904633b8/"
+              target="_blank"
+              rel="noopener"
+            >
+              <span>LINKEDIN</span>
+              linkedin.com/in/judy-ngethe ↗
+            </a>
+
+            <!--
+              Physical/contact address.
+
+              This is displayed as ordinary text.
+              It is not a clickable link.
+            -->
+            <div class="contact-address">
+              <span>ADDRESS</span>
+              00100 GPO, Nairobi, Kenya
+            </div>
+
+            <!--
+              Additional information about how the contact links work.
+
+              This also explains that a proper website contact form
+              would require connecting an external form service.
+            -->
+            <p class="contact-note">
+              The email and telephone links open your device’s email or calling
+              application. A website contact form can be connected to a form
+              service when you are ready to publish.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ====================================================== -->
+    <!-- FOOTER                                                 -->
+    <!-- ====================================================== -->
+
+    <!--
+      FOOTER is the bottom part of the website.
+
+      It contains the short logo, copyright information
+      and a link to return to the top of the page.
+    -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <!--
+          Small footer logo.
+
+          Clicking it takes the visitor back to the Home section.
+        -->
+        <a class="brand brand-footer" href="#home"> JN<span>.</span> </a>
+
+        <!--
+          Copyright information.
+
+          Notice the empty span with id="year".
+
+          JavaScript can find this element using its ID
+          and automatically insert the current year.
+        -->
+        <p>© <span id="year"></span> Judy Ngethe. Professional Portfolio.</p>
+
+        <!-- Link that takes the visitor back to the top of the website. -->
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
+
+<!--
+  END OF HTML DOCUMENT
+
+  Quick reminder:
+
+  HTML = Structure
+  CSS = Appearance and design
+  JavaScript = Behaviour and interactivity
+
+  HTML creates the sections, headings, paragraphs, buttons and links.
+  CSS makes everything look professional.
+  JavaScript makes features such as the mobile navigation interactive.
+-->
